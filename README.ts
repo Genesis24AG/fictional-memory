@@ -1,5 +1,5 @@
 # fictional-memory
->> 🔭177859🤨👉0️⃣
+>> 🔭🤨👉0️⃣
 #
 #
 BOARD
