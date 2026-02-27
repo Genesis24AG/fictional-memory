@@ -66,11 +66,11 @@ def decrypt_bricks(encrypted_blob_b32, key_b64, iv_hex, tag_hex):
     tag         = bytes.fromhex(tag_hex)
     ct           = base32.b32decode(encrypted_blob_b32)
     aesgcm = AESGCM(key)
-|    
+    |    
     # AESGCM expects ciphertext || tag concatenated
     plaintext = aesgcm.decrypt(iv, ct + tag, associated_data=None)
     return json.loads(plaintext.decode())
-|
+  |
 # Example usage 🧱-cli
 if __name__ == "__main__":
     from yourproject.pipeline import load_pipeline_json
@@ -94,6 +94,7 @@ __𖠌𖠌
     //08869856355474851665
     ///a53s04sr0s2ikm8evjope7iqgjb8rq6k-xLHfmG9xGpQ
     \MqRGndTyO5wRhEx_HLm8bQq3pIefldmfog2tSU3F9eVt6y5smZ1H5sbyB2lWner8ThVxQ
+     [[{Ifug7KYPuEKcVwlHS4xEVi_gPyaiM6Qk_qitQAlZCFUEqTYDcaZuYdotuifr}]]
 |
 0410-5579-4632
 _privateRelay🪟
