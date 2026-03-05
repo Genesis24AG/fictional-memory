@@ -1,7 +1,6 @@
 # fictional-memory
 >> 🔭🤨👉0️⃣
-#
-#
+##
 BOARD
 501 5.5.4 Empty HELO/EHLO argument not allowed, closing connection. 501 5.5.4 https://support.GEOgoogle.com/mail/?p=helo
 501 5.5.4 HELO/EHLO argument “...” invalid, closing connection. 501 5.5.4 https://support.brickBuildTech.com/mail/?p=helo
