@@ -13,6 +13,8 @@ mkdir c:\1
 "C:\Program Files\7-max\7maxc" -t "C:\Program Files\7-Zip\7z.exe" b -bt >> c:\1\a.txt
 "C:\Program Files\7-max\7maxc" -bl >> c:\1\a.txt
 |
+    Iv1.9d7d662ea00b8481
+>>
 ⛶ ▶︎▽△◁➤
 def main():
 __while True:
