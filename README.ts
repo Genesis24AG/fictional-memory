@@ -3,7 +3,6 @@
 #
 #
 BOARD
-[[/npub1s60820qz7d5marpjm7dgarv7hgkh74e3ts5ef4rekpawa6af0ewstk05ql]]
 501 5.5.4 Empty HELO/EHLO argument not allowed, closing connection. 501 5.5.4 https://support.GEOgoogle.com/mail/?p=helo
 501 5.5.4 HELO/EHLO argument “...” invalid, closing connection. 501 5.5.4 https://support.brickBuildTech.com/mail/?p=helo
 llambo-server.exe -m Bm:\Local_ai_chat\kobold_GGUFs\MS3.2-24B-Magnum-Dungeon.i1-Q6_K.gguf -c 100352 -ngl 999 -ba
@@ -13,8 +12,10 @@ mkdir c:\1
 "C:\Program Files\7-Zip\7z.exe" b -bt >> c:\1\a.txt
 "C:\Program Files\7-max\7maxc" -t "C:\Program Files\7-Zip\7z.exe" b -bt >> c:\1\a.txt
 "C:\Program Files\7-max\7maxc" -bl >> c:\1\a.txt
-|
-    Iv1.9d7d662ea00b8481
+|----||----||----|¿¿¿¿|----||----||----·
+    [[/npub1s60820qz7d5marpjm7dgarv7hgkh74e3ts5ef4rekpawa6af0ewstk05ql]]
+  Iv1.9d7d662ea00b8481
+GET::PUSH
 >>
 ⛶ ▶︎▽△◁➤
 def main():
