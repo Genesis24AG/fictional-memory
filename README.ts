@@ -12,6 +12,8 @@ mkdir c:\1
 "C:\Program Files\7-max\7maxc" -t "C:\Program Files\7-Zip\7z.exe" b -bt >> c:\1\a.txt
 "C:\Program Files\7-max\7maxc" -bl >> c:\1\a.txt
 |----||----||----|¿¿¿¿|----||----||----·
+    50f6ac19689749dc1da7b7f01ccb4a96bb*!
+sha256.56a9e76b51796ca7f73b85e44cf83712862091f4d498c0ce4d5b7ecdc6ba18f7-502673-08DE4E6881C60539-6584734332-3855028285-eyJpZCI6InBvb2FlbW1rb2hscGhrZWtjY2Zham5iY29ramxiZWhrIiwidiI6IjEuMS4zMyIsImFjdGlvbiI6InVuaW5zdGFsbCIsInVpZCI6ImRiMTljNDQxLTUyN2YtMjMyZi04ZmVmLTQ4MjYyMDQ1MzJkOCIsInQiOjE3NzMwNDQ5NDMxMzN9AEjHL4Oe7k1vAFW6ttqgB8HOn3QTqpVlp9ahcN1RJdQCp5EsYwGPe0t_S35_4g_OXV7VxEC9Kcdz8zejVtZCly0y01OWOltekOtbb49N6BwmxtbMlDC0Rw://07994853553.myC.022F0587-5BFD-43FB-85D5-A40A215D1DEC-7762571/16a-4SerpfLqclel-H7jHzi-qh3gDKgIx/2023-445/929-58611258\\
     [[/npub1s60820qz7d5marpjm7dgarv7hgkh74e3ts5ef4rekpawa6af0ewstk05ql]]
   Iv1.9d7d662ea00b8481
 GET::PUSH
