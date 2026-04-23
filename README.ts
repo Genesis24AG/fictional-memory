@@ -60,7 +60,7 @@ def create_structure(base_path, structure):
             with open(os.path.join(dir_path, file), 'w') as f:
                 f.write(f'// {file} content')
 |
-# Create the project structure
+# Create the project structure ♟ vs. ♙ 
 create_structure('.', project_structure)
 |
 print('Next.js project structure created successfully.')
@@ -69,8 +69,22 @@ def route: A-path: {
 _$$GENESIS42$$
 ‘’’$$GENESIS24$$’’’
 }
-*A-path algorithm
+*A-path algorithm 𓆝 𓆟 𓆞 𓆝 𓆟
 <🧪>
+ <0000-0000>                           \{matrix-1acc⁀➴parcelˆparsed-000𖦏}
+  <00000000>                             /matrix = ⊞
+   <<00000001>>                          /acc°˖➴
+       <00000000_00000001>                      [⛀·mergee]
+        <00000000>
+         <10000000>                      |?               //🙃🫱🖤
+    <00-00-00-0/1>                                        \\®©℀
+   <0000-1000>                                  [⛃·merged]
+       <00000000_10000000>
+        <00000000>
+         <10000000>
+       <00000000>
+    <00000000>
+ <1>
 >>💧
 |
 [[Ri5$b0nF?8krM1#}🔒]
